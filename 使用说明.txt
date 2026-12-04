@@ -1,0 +1,13 @@
+# 圣诞树 Windows EXE 构建包
+
+此包通过 GitHub 的 Windows 构建环境生成真正的 Windows 单文件 EXE，不需要在你的电脑安装 Python 或 .NET。
+
+## 操作步骤
+1. 登录 https://github.com/ 并创建一个新仓库（Repository），名字可填 `ChristmasTree`，选择 Public 或 Private 均可。
+2. 将本 ZIP 解压，把里面的所有文件和 `.github` 文件夹上传到仓库根目录（不要把外层文件夹再套一层）。
+3. 打开仓库顶部的 **Actions** 页面。
+4. 左侧选择 **Build Windows EXE**，点击 **Run workflow**，再点绿色的 **Run workflow**。
+5. 等待构建完成，点开最新一次运行记录，在页面底部 **Artifacts** 下载 `ChristmasTree-Windows-x64`。
+6. 解压后双击 `ChristmasTree.exe` 即可。按 Esc 或鼠标右键退出，鼠标左键拖动移动。
+
+提示：首次运行 Windows 可能会弹出 SmartScreen 提示，这是未签名的个人小程序常见提示。请只运行你自己构建的文件。
